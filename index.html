@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>game 1</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="game for roulette r1" />
+  <link rel="stylesheet" href="main.css">
+  <!-- <link rel="icon" href="favicon.png"> -->
+</head>
+<body>
+    <div id="layout">
+        <div id="silos">
+            <div class="silo"></div>
+            <div class="silo"></div>
+        </div>
+
+        <div id="main">
+            <div id="shop">
+                <label for="cropSelector">Select Crop:</label>
+                <select id="cropSelector"></select>
+            </div>
+
+            <div id="farms">
+                <div class="plot" id="p1">
+                    <button class="farmland farm" id="f1-1">Click me to Plant!</button>
+                    <button class="farmland" id="f1-2">Click me to Plant!</button>
+                    <button class="farmland" id="f1-3">Click me to Plant!</button>
+                    <button class="farmland" id="f1-4">Click me to Plant!</button>
+                    <button class="farmland" id="f1-5">Click me to Plant!</button>
+                    <button class="farmland" id="f1-6">Click me to Plant!</button>
+                    <button class="farmland" id="f1-7">Click me to Plant!</button>
+                    <button class="farmland" id="f1-8">Click me to Plant!</button>
+                    <button class="farmland" id="f1-9">Click me to Plant!</button>
+                    <button class="farmland" id="f1-10">Click me to Plant!</button>
+                    <button class="farmland" id="f1-11">Click me to Plant!</button>
+                    <button class="farmland" id="f1-12">Click me to Plant!</button>
+                </div>
+                <div class="plot" id="p2">
+                    <button class="farmland" id="f2-1">Click me to Plant!</button>
+                    <button class="farmland" id="f2-2">Click me to Plant!</button>
+                    <button class="farmland" id="f2-3">Click me to Plant!</button>
+                    <button class="farmland" id="f2-4">Click me to Plant!</button>
+                    <button class="farmland" id="f2-5">Click me to Plant!</button>
+                    <button class="farmland" id="f2-6">Click me to Plant!</button>
+                    <button class="farmland" id="f2-7">Click me to Plant!</button>
+                    <button class="farmland" id="f2-8">Click me to Plant!</button>
+                    <button class="farmland" id="f2-9">Click me to Plant!</button>
+                    <button class="farmland" id="f2-10">Click me to Plant!</button>
+                    <button class="farmland" id="f2-11">Click me to Plant!</button>
+                    <button class="farmland" id="f2-12">Click me to Plant!</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="extras">
+            <div id="placeholder"></div>
+
+            <div id="xpArea">
+                <div id="xpBarContainer">
+                    <div id="xpLevel">0</div>
+                    <div id="xpBar">
+                        <div id="filledXP"></div>
+                        <div class="divider" style="left: 10%;"></div>
+                        <div class="divider" style="left: 20%;"></div>
+                        <div class="divider" style="left: 30%;"></div>
+                        <div class="divider" style="left: 40%;"></div>
+                        <div class="divider" style="left: 50%;"></div>
+                        <div class="divider" style="left: 60%;"></div>
+                        <div class="divider" style="left: 70%;"></div>
+                        <div class="divider" style="left: 80%;"></div>
+                        <div class="divider" style="left: 90%;"></div>
+                    </div>
+                </div>
+                <button onclick="gainXP(1000,1000,1)">Click to Gain XP</button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="src/main.mjs"></script>
+</body>
+</html>
